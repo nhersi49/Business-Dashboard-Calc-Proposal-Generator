@@ -82,13 +82,6 @@ This was a six-person team project. **I built the Business Analytics Dashboard a
 | Database | MySQL (schema + migration scripts) |
 | Tooling | Git/GitHub, oxlint, Vercel (hosting) |
 
-## Screenshots
-
-| Business dashboard | Proposal editor |
-| --- | --- |
-| ![Dashboard](docs/dashboard.png) | ![Proposal editor](docs/proposal-editor.png) |
-
-[View a sample generated proposal (PDF)](docs/sample-proposal.pdf)
 
 ## Run it locally
 
